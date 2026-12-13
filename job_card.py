@@ -12,7 +12,9 @@ class Vehicle(BaseModel):
 class Damage(BaseModel):
     area: str = Field(description="e.g. rear bumper, front left wheel")
     type: str = Field(description="e.g. dent, scratch, crack, kerb rash")
-
+    severity: Literal["minor", "moderate", "major", "unknown"] = Field(
+        description="Judge from photos if provided. 'unknown' if there are no photos showing it."
+    )
 
 class JobCard(BaseModel):
     summary: str = Field(description="One plain-English sentence for the front desk")
