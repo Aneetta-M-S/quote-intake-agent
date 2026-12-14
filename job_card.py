@@ -24,3 +24,15 @@ class JobCard(BaseModel):
     urgency: Literal["low", "normal", "high"]
     missing_info: list[str] = Field(description="What staff still need before they can quote")
     customer_reply: str = Field(description="Short, friendly reply. Never quote a price or a date.")
+
+JobStatus = Literal["new", "awaiting_info", "quoted", "booked", "in_progress", "completed"]
+
+
+class Job(BaseModel):
+    id: int
+    created_at: str
+    status: JobStatus
+    customer_name: str
+    customer_email: str
+    customer_phone: str
+    card: JobCard

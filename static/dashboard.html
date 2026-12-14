@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · Quote Intake Agent</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Quote Intake Agent</h1>
+    <nav><a href="/">New enquiry</a> <a href="/dashboard">Dashboard</a></nav>
+  </header>
+
+  <main class="dashboard">
+    <div id="tiles" class="tiles"></div>
+    <section class="card">
+      <h2>Jobs</h2>
+      <table>
+        <thead>
+          <tr><th>#</th><th>Customer</th><th>Vehicle</th><th>Damage</th><th>Line</th><th>Urgency</th><th>Status</th></tr>
+        </thead>
+        <tbody id="jobs-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/static/dashboard.js"></script>
+</body>
+</html>

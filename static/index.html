@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote Intake Agent</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header><h1>Quote Intake Agent</h1><nav><a href="/">New enquiry</a> <a href="/dashboard">Dashboard</a></nav></header>
+
+  <main>
+    <form id="intake-form" class="card">
+      <h2>Customer enquiry</h2>
+
+      <label for="customer_name">Customer name</label>
+        <input id="customer_name" name="customer_name">
+
+        <label for="customer_email">Email</label>
+        <input id="customer_email" name="customer_email" type="email">
+
+        <label for="customer_phone">Phone</label>
+        <input id="customer_phone" name="customer_phone" type="tel">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="7" required></textarea>
+
+      <label for="photos">Damage photos (up to 5)</label>
+      <input id="photos" name="photos" type="file"
+             accept="image/jpeg,image/png,image/webp,image/gif" multiple>
+
+      <button id="submit-btn" type="submit">Create job card</button>
+      <p id="error" class="error"></p>
+    </form>
+
+    <section id="result" class="card">
+      <p class="muted">The job card will appear here.</p>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
